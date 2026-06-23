@@ -1,0 +1,19 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // OSGeo repository for osmdroid
+        maven { url 'https://repo.osgeo.org/repository/release/' }
+    }
+}
+
+rootProject.name = "M-Hike"
+include ':app'

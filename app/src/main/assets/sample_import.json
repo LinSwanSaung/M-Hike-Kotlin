@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Sunset Ridge Trail",
+    "location": "Blue Mountains, NSW",
+    "date_iso": "2024-10-15",
+    "parking": 1,
+    "length_km": 8.5,
+    "difficulty": "Medium",
+    "description": "A beautiful trail offering stunning sunset views from the ridge. The path winds through native bushland with several lookout points along the way.",
+    "terrain_type": "Rocky and bushland",
+    "estimated_duration": "3-4 hours"
+  },
+  {
+    "name": "Waterfall Creek Walk",
+    "location": "Royal National Park, NSW",
+    "date_iso": "2024-09-22",
+    "parking": 1,
+    "length_km": 4.2,
+    "difficulty": "Easy",
+    "description": "A gentle walk following the creek to a spectacular waterfall. Perfect for families and beginners.",
+    "terrain_type": "Creek side path",
+    "estimated_duration": "2 hours"
+  },
+  {
+    "name": "Mount Challenge Summit",
+    "location": "Grampians, VIC",
+    "date_iso": "2024-08-10",
+    "parking": 0,
+    "length_km": 12.3,
+    "difficulty": "Hard",
+    "description": "A challenging ascent to the highest peak in the region. Requires good fitness and hiking experience. Panoramic 360-degree views from the summit.",
+    "terrain_type": "Steep rocky terrain",
+    "estimated_duration": "6-8 hours"
+  }
+]
+

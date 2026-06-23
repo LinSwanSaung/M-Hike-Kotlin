@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme using Material 3 -->
+    <style name="Theme.MHike" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Material 3 uses dynamic colors on Android 12+ -->
+        <!-- Custom colors from Material Theme Builder are used as fallback -->
+    </style>
+</resources>
